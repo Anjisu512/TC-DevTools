@@ -110,8 +110,8 @@ Context Viewer의 삭제는 Teamcenter 서버에 `unlinkAndDeleteObjects` 요청
 - 팝업 전환 아이콘 변경, 제작자 표기 및 저작권 고지 추가
 
 ## 알려진 제한
-
-- 실제 Teamcenter AWC 환경에서의 전체 동작은 아직 검증 중입니다.
+- 기능의 동작은 2406 버전 기준입니다.
+- 각 TC의 버전별로는 현재 검증중입니다 
 
 ## 저작권 및 사용 제한
 
